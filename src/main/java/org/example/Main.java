@@ -1,6 +1,7 @@
-package org.example.Service;
+package org.example;
 
 import org.example.Student;
+import org.example.Course;
 
 public class Main {
     public static void main(String[] args) {
@@ -30,12 +31,12 @@ public class Main {
         Course c = new Course();
         c.setCourseID("00001");
         c.setCourseName("Integrative Programming");
-        c.setProgram("Information Technology\n");
+        c.setProgram("Information Technology");
 
         Course c1 = new Course();
         c1.setCourseID("00002");
         c1.setCourseName("Database Systems");
-        c1.setProgram("Information Technology\n");
+        c1.setProgram("Information Technology");
 
         // Displaying Course info
         System.out.println("Course Information:");

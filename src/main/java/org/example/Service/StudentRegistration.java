@@ -27,7 +27,7 @@ public class StudentRegistration {
         }
     }
 
-    public void updateStudent(Student student){
+    public void removeStudent(Student student){
         for(int i = 0; i < studentLists.size(); i++){
             if(studentLists.get(i).getStudentName().equals(student.getStudentName())){
                 studentLists.remove(i);

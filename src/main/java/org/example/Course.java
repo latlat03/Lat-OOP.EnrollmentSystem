@@ -1,10 +1,12 @@
-package org.example.;
+package org.example;
 
 public class Course {
     private String courseID;
     private String courseName;
     private String program;
 
+    public Course() {
+    }
     // Constructor
     public Course(String courseID, String courseName, String program) {
         this.courseID = courseID;

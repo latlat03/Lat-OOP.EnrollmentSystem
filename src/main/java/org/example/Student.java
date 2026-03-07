@@ -1,4 +1,4 @@
-package org.example.;
+package org.example;
 
 public class Student {
 
@@ -33,6 +33,10 @@ public class Student {
 
     public String getProgram() {
         return program;
+    }
+
+    public void setProgram(String program) {
+        this.program = program;
     }
 
     @Override
