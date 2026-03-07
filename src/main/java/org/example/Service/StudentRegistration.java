@@ -1,44 +1,33 @@
 package org.example.Service;
+
 import org.example.Student;
 
-import java.util.ArrayList;
+public class StudentRegistration extends Registration<Student> {
 
-public class StudentRegistration {
-    private ArrayList<Student> studentLists = new ArrayList<>();
-
-    public void addStudent(Student student){
-        studentLists.add(student);
-    }
-
-    public void displayAllStudent(){
-        for(Student p : studentLists){
-            System.out.println(p.getStudentID());
-            System.out.println(p.getStudentName());
-            System.out.println(p.getProgram());
-        }
-    }
-
-    public void updateStudent(Student student){
-        for(int i = 0; i < studentLists.size(); i++){
-            if(studentLists.get(i).getStudentName().equals(student.getStudentName())){
-                studentLists.set(i, student);
-                break;
+    // Update student by ID
+    public void updateStudent(Student student) {
+        for (int i = 0; i < list.size(); i++) {
+            if (list.get(i).getInstructorID().equals(student.getInstructorID())) {
+                list.set(i, student);
+                System.out.println("Student updated successfully!");
+                return;
             }
         }
+        System.out.println("Student not found.");
     }
 
-    public void removeStudent(Student student){
-        for(int i = 0; i < studentLists.size(); i++){
-            if(studentLists.get(i).getStudentName().equals(student.getStudentName())){
-                studentLists.remove(i);
-                break;
-            }
+    public void removeStudent(String studentID) {
+        boolean removed = list.removeIf(s -> s.getInstructorID().equals(studentID));
+        if (removed) {
+            System.out.println("Student removed successfully!");
+        } else {
+            System.out.println("Student not found.");
         }
     }
 
-    public void removeCourse(Student course){
-        for (int i = 0; i < studentLists.size(); i++){
-            studentLists.remove(i);
-        }
+    public void add(Student s2) {
+    }
+
+    public void displayAll() {
     }
 }
