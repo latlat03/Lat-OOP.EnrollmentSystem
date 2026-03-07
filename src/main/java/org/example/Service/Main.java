@@ -1,7 +1,7 @@
 package org.example.Service;
 
-import org.example.Student;
-import org.example.Course;
+import org.example.Entity.Person;
+import org.example.Entity.Student;
 
 public class Main {
     public static void main(String[] args) {
@@ -25,12 +25,12 @@ public class Main {
         System.out.println("----- All Students -----");
         studentReg.displayAll();
 
-        Course c1 = new Course();
+        Person.Course c1 = new Person.Course();
         c1.setInstructorID("00001");
         c1.setInstrucName("Integrative Programming");
         c1.setInstrucCourse("Information Technology");
 
-        Course c2 = new Course();
+        Person.Course c2 = new Person.Course();
         c2.setInstructorID("00002");
         c2.setInstrucName("Database Systems");
         c2.setInstrucCourse("Information Technology");
@@ -44,7 +44,7 @@ public class Main {
         Student updatedS1 = new Student("000123", "John Smith", "Information Technology");
         studentReg.updateStudent(updatedS1);
 
-        Course updatedC2 = new Course("00002", "Advanced Database Systems", "Information Technology");
+        Person.Course updatedC2 = new Person.Course("00002", "Advanced Database Systems", "Information Technology");
         courseReg.updateCourse(updatedC2);
 
         System.out.println("----- Updated Students -----");

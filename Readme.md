@@ -1,9 +1,11 @@
-# Encapsulation
+# Inheritance
 
 ---
 
-Author: Lat, Zeus Aron M.
+![](src/main/resources/Images/Person.png)
 
-**Description
 
-![Screenshot (3).png](../../Pictures/Screenshots/Screenshot%20%283%29.png)
+![](src/main/resources/Images/Instructor.png)
+
+
+![](src/main/resources/Images/Student.png)

@@ -1,4 +1,4 @@
-package org.example;
+package org.example.Entity;
 
 public class Instructor extends Person{
     private String course;

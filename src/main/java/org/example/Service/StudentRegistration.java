@@ -1,6 +1,6 @@
 package org.example.Service;
 
-import org.example.Student;
+import org.example.Entity.Student;
 
 public class StudentRegistration extends Registration<Student> {
 

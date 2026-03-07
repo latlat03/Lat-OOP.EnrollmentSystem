@@ -1,11 +1,11 @@
 package org.example.Service;
 
-import org.example.Course;
+import org.example.Entity.Person;
 
-public class CourseRegistration extends Registration<Course> {
+public class CourseRegistration extends Registration<Person.Course> {
 
     // Update course by ID
-    public void updateCourse(Course course) {
+    public void updateCourse(Person.Course course) {
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i).getInstructorID().equals(course.getInstructorID())) {
                 list.set(i, course);

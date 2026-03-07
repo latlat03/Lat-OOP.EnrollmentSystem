@@ -1,21 +1,21 @@
-package org.example;
+package org.example.entity;
 
-public class Student extends Instructor {
+import org.example.Entity.Person;
 
-    public Student() {
-        super();
+public class Student extends Person {
+    private String program;
+
+    public Student(String personID, String personName, String program){
+        super(personID, personName);
+        this.program = program;
     }
 
-    public Student(String instructorID, String instrucName, String instrucCourse) {
-        super(instructorID, instrucName, instrucCourse);
+    public String getProgram(){
+        return program;
     }
 
-    @Override
-    public String toString() {
-        return "Student{" +
-                "ID='" + getInstructorID() + '\'' +
-                ", Name='" + getInstrucName() + '\'' +
-                ", Program='" + getInstrucCourse() + '\'' +
-                '}';
+    public void setProgram(String program){
+        this.program = program;
     }
+
 }
