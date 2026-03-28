@@ -1,0 +1,26 @@
+package org.example.Service;
+
+import org.example.Entity.Course;
+
+public class CourseRegistration extends Registration<Course> {
+
+    public void updateCourse(Course course) {
+        for (int i = 0; i < list.size(); i++) {
+            if (list.get(i).getCourseID().equals(course.getCourseID())) {
+                list.set(i, course);
+                System.out.println("Course updated successfully!");
+                return;
+            }
+        }
+        System.out.println("Course not found.");
+    }
+
+    public void removeCourse(String courseID) {
+        boolean removed = list.removeIf(c -> c.getCourseID().equals(courseID));
+        if (removed) {
+            System.out.println("Course removed successfully!");
+        } else {
+            System.out.println("Course not found.");
+        }
+    }
+}
